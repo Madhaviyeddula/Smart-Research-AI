@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+openai
+faiss-cpu
+numpy
+pydantic
+python-dotenv
+pdfplumber
+python-docx
+beautifulsoup4
+langgraph
