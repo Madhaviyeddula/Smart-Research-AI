@@ -188,7 +188,7 @@ export default function ChatBox() {
               </div>
               <div>
                 <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                  AI Research Assistant
+                  Smart Research AI
                 </h1>
                 <p className="text-sm text-gray-500">Intelligent Document Q&A System</p>
               </div>
